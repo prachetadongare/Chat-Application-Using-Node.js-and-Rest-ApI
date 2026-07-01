@@ -1,0 +1,191 @@
+body {
+    margin: 0;
+    padding: 0;
+    background: #ece5dd;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.login-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+.login-box {
+    background: white;
+    padding: 30px;
+    border-radius: 10px;
+    width: 320px;
+    box-shadow: 0 0 10px gray;
+    text-align: center;
+}
+
+.login-box input {
+    width: 90%;
+    padding: 10px;
+    margin-top: 15px;
+}
+
+.login-box button {
+    margin-top: 20px;
+    padding: 10px;
+    width: 100%;
+    background: #25D366;
+    border: none;
+    color: white;
+    cursor: pointer;
+}
+
+.chat-container {
+
+    width: 500px;
+    margin: 20px auto;
+    background: white;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 0 10px gray;
+
+}
+
+.chat-box {
+
+    height: 420px;
+
+    overflow-y: auto;
+
+    overflow-x: hidden;
+
+    padding: 15px;
+
+    background: #ece5dd;
+
+}
+
+.my-message {
+
+    background: #DCF8C6;
+
+    padding: 12px;
+
+    border-radius: 12px;
+
+    max-width: 65%;
+
+    width: max-content;
+
+    margin-left: auto;
+
+    margin-bottom: 12px;
+
+    word-wrap: break-word;
+
+}
+
+.other-message {
+
+    background: white;
+
+    padding: 12px;
+
+    border-radius: 12px;
+
+    max-width: 65%;
+
+    width: max-content;
+
+    margin-bottom: 12px;
+
+    word-wrap: break-word;
+
+}
+
+.time {
+
+    font-size: 11px;
+    color: gray;
+    margin-top: 5px;
+
+}
+
+.input-area {
+
+    display: flex;
+
+    padding: 15px;
+
+    gap: 10px;
+
+    background: white;
+
+    border-top: 1px solid lightgray;
+
+}
+
+.input-area input {
+
+    flex: 1;
+
+    padding: 12px;
+
+    font-size: 16px;
+
+    border-radius: 25px;
+
+    border: 1px solid gray;
+
+    outline: none;
+
+}
+
+.input-area button {
+
+    padding: 12px 22px;
+
+    background: #25D366;
+
+    border: none;
+
+    color: white;
+
+    border-radius: 25px;
+
+    cursor: pointer;
+
+    font-size: 16px;
+
+}
+
+.header {
+    background: #075E54;
+    color: white;
+    padding: 15px;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.header h2 {
+    margin: 0;
+}
+
+.header p {
+    margin: 5px 0 0;
+    font-size: 14px;
+}
+
+.logout-btn {
+
+    background: red;
+    color: white;
+
+    border: none;
+
+    padding: 8px 15px;
+
+    cursor: pointer;
+
+    border-radius: 5px;
+
+}
